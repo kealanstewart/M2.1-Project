@@ -11,8 +11,8 @@
 
 // ================= SETTINGS =================
 const char* WIFI_SSID = "iotroam";
-const char* WIFI_PASS = "xwRUNiOBai";
-const char* API_KEY   = "df-djI6XzltTEVSN01mMzhScDhTRjR0RGZXdEZRejNpdjRqOTM2V1ItdTZCUkU2NE9lS0tubk8xM2NLY28wRVJOYTI1NQ==";
+const char* WIFI_PASS = "";
+const char* API_KEY   = "df-dj";
 
 const String BASE_URL  = "https://datafoundry.id.tue.nl/v1";
 const char* CHAT_MODEL = "hermes-2-pro-llama-3-8b";
